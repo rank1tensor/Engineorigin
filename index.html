@@ -3,52 +3,172 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Engineorigin</title>
+<title>Engineorigin | Where intelligence begins</title>
+<meta name="description" content="Engineorigin is an AI company. Our first model, Sentient, is where we begin to innovate.">
 <style>
+  :root {
+    --bg: #faf9f5;
+    --card: #ffffff;
+    --text: #1f1e1d;
+    --muted: #6b6a68;
+    --line: #e8e6dc;
+    --accent: #d97757;
+  }
   * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
   body {
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 24px;
-    background: radial-gradient(circle at 50% 20%, #1a2340, #0a0d14 70%);
-    color: #e8ecf5;
-    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
   }
-  h1 {
-    font-size: clamp(2.4rem, 11vw, 4.5rem);
-    font-weight: 800;
-    letter-spacing: -0.03em;
-    background: linear-gradient(90deg, #7aa2ff, #c084fc);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
+  h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
   }
-  p {
-    margin-top: 14px;
-    color: #8b95ad;
-    font-size: 1.1rem;
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 22px; }
+
+  nav {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 22px 0;
   }
-  .badge {
-    display: inline-block;
-    margin-top: 28px;
-    padding: 8px 18px;
-    border: 1px solid #2a3350;
-    border-radius: 999px;
-    color: #7aa2ff;
-    font-size: 0.85rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+  .logo { font-family: Georgia, serif; font-size: 1.3rem; font-weight: 600; }
+  .logo span { color: var(--accent); }
+  nav a.btn-sm {
+    text-decoration: none; color: var(--text);
+    border: 1px solid var(--line); background: var(--card);
+    padding: 8px 16px; border-radius: 999px; font-size: 0.9rem;
+  }
+
+  .hero {
+    display: grid; grid-template-columns: 1.1fr 0.9fr;
+    gap: 40px; align-items: center; padding: 56px 0 72px;
+  }
+  .eyebrow {
+    color: var(--accent); font-size: 0.8rem; font-weight: 600;
+    letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 16px;
+  }
+  .hero h1 { font-size: clamp(2.4rem, 6vw, 3.9rem); }
+  .hero p { margin-top: 20px; color: var(--muted); font-size: 1.1rem; max-width: 520px; }
+  .cta {
+    display: inline-block; margin-top: 30px; text-decoration: none;
+    background: var(--text); color: var(--bg);
+    padding: 13px 26px; border-radius: 10px; font-weight: 600;
+  }
+  .art {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 24px; padding: 18px;
+  }
+  .art svg { width: 100%; height: auto; display: block; }
+
+  section { padding: 64px 0; border-top: 1px solid var(--line); }
+  section h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); margin-bottom: 18px; }
+  .lead { color: var(--muted); font-size: 1.1rem; max-width: 680px; }
+
+  .model {
+    margin-top: 30px; background: var(--card);
+    border: 1px solid var(--line); border-radius: 20px; padding: 32px;
+  }
+  .tag {
+    display: inline-block; font-size: 0.75rem; font-weight: 600;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--accent); border: 1px solid var(--accent);
+    padding: 4px 12px; border-radius: 999px; margin-bottom: 14px;
+  }
+  .model h3 { font-size: 2rem; margin-bottom: 10px; }
+  .model p { color: var(--muted); max-width: 640px; }
+
+  .grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 18px; margin-top: 30px;
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 16px; padding: 24px;
+  }
+  .card h3 { font-size: 1.3rem; margin-bottom: 8px; }
+  .card p { color: var(--muted); font-size: 0.98rem; }
+
+  footer {
+    border-top: 1px solid var(--line); padding: 30px 0;
+    color: var(--muted); font-size: 0.9rem;
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  }
+
+  @media (max-width: 800px) {
+    .hero { grid-template-columns: 1fr; padding: 32px 0 48px; }
+    .grid { grid-template-columns: 1fr; }
+    .model { padding: 24px; }
   }
 </style>
 </head>
 <body>
-  <main>
-    <h1>Engineorigin</h1>
-    <p>Where engineering begins.</p>
-    <span class="badge">Coming soon</span>
-  </main>
+<div class="wrap">
+
+  <nav>
+    <div class="logo">Engine<span>origin</span></div>
+    <a class="btn-sm" href="#sentient">Meet Sentient</a>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <div class="eyebrow">AI research and products</div>
+      <h1>Where intelligence begins.</h1>
+      <p>Engineorigin is a company built to innovate. We design AI that is thoughtful, useful, and made to expand what people can create. Our first model, Sentient, is only the starting point.</p>
+      <a class="cta" href="#sentient">Explore Sentient</a>
+    </div>
+    <div class="art">
+      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract illustration of a glowing core with orbiting connected nodes">
+        <rect width="400" height="400" rx="16" fill="#faf9f5"/>
+        <circle cx="200" cy="200" r="150" fill="none" stroke="#e8e6dc" stroke-width="2"/>
+        <circle cx="200" cy="200" r="105" fill="none" stroke="#e8e6dc" stroke-width="2"/>
+        <circle cx="200" cy="200" r="60" fill="none" stroke="#e8e6dc" stroke-width="2"/>
+        <g stroke="#1f1e1d" stroke-width="1.5" opacity="0.55">
+          <line x1="200" y1="200" x2="350" y2="200"/>
+          <line x1="200" y1="200" x2="94" y2="94"/>
+          <line x1="200" y1="200" x2="130" y2="330"/>
+          <line x1="200" y1="200" x2="305" y2="306"/>
+          <line x1="200" y1="200" x2="260" y2="148"/>
+          <line x1="350" y1="200" x2="305" y2="306"/>
+          <line x1="94" y1="94" x2="130" y2="330"/>
+        </g>
+        <circle cx="350" cy="200" r="10" fill="#1f1e1d"/>
+        <circle cx="94" cy="94" r="10" fill="#1f1e1d"/>
+        <circle cx="130" cy="330" r="10" fill="#1f1e1d"/>
+        <circle cx="305" cy="306" r="10" fill="#1f1e1d"/>
+        <circle cx="260" cy="148" r="7" fill="#d97757"/>
+        <circle cx="200" cy="200" r="34" fill="#d97757"/>
+        <circle cx="200" cy="200" r="14" fill="#faf9f5"/>
+      </svg>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>We build to discover what is next.</h2>
+    <p class="lead">Every great system has an origin: a first idea, a first experiment, a first model. Engineorigin exists to be that beginning. We combine curiosity with careful engineering to turn bold ideas into AI that people can trust and build on.</p>
+    <div class="grid">
+      <div class="card"><h3>Innovate</h3><p>We explore new ideas early and ship what works, always asking what AI could do next.</p></div>
+      <div class="card"><h3>Engineer</h3><p>Reliable systems come from solid foundations. We care about the details that make AI dependable.</p></div>
+      <div class="card"><h3>Understand</h3><p>We build AI that helps people think, learn, and create, not just answer.</p></div>
+    </div>
+  </section>
+
+  <section id="sentient">
+    <h2>Our first model.</h2>
+    <div class="model">
+      <span class="tag">Our first model</span>
+      <h3>Sentient</h3>
+      <p>Sentient is the first model from Engineorigin and the foundation for everything we build next. It marks the start of our journey to create AI that is capable, thoughtful, and made for people.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div>© 2026 Engineorigin. All rights reserved.</div>
+    <div>Where we innovate.</div>
+  </footer>
+
+</div>
 </body>
-</html>
+         </html>
