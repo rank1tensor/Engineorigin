@@ -1,8 +1,54 @@
 <!DOCTYPE html>
-<html>
-<head><title>Originwhy</title></head>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engineorigin</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 24px;
+    background: radial-gradient(circle at 50% 20%, #1a2340, #0a0d14 70%);
+    color: #e8ecf5;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 {
+    font-size: clamp(2.4rem, 11vw, 4.5rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    background: linear-gradient(90deg, #7aa2ff, #c084fc);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  p {
+    margin-top: 14px;
+    color: #8b95ad;
+    font-size: 1.1rem;
+  }
+  .badge {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 8px 18px;
+    border: 1px solid #2a3350;
+    border-radius: 999px;
+    color: #7aa2ff;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+</style>
+</head>
 <body>
-  <h1>Originwhy</h1>
-  <p>Coming soon.</p>
+  <main>
+    <h1>Engineorigin</h1>
+    <p>Where engineering begins.</p>
+    <span class="badge">Coming soon</span>
+  </main>
 </body>
 </html>
